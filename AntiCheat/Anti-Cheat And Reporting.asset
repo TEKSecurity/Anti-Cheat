@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a776487618c5eca41bfe2a54260297f7, type: 3}
+  m_Name: Anti-Cheat And Reporting
+  m_EditorClassIdentifier: 
+  Name: Anti-Cheat And Reporting
+  Version: 1.0.2
+  MinMFPSVersion: 1.9.2
+  Instructions: "This addon adds advanced support for the <b>Anti-Cheat Toolkit</b>
+    asset and the integration of a <b>user report system</b> in your game.\r\n\n<b>Require:</b>\n\n\u25A0
+    ULogin Pro 2.3.5 or later\n\u25A0 Anti-Cheat Toolkit\n\r\n<?link=https://assetstore.unity.com/packages/tools/utilities/anti-cheat-toolkit-2021-202695?aid=1101lJFi>Anti-Cheat
+    Toolkit (ACT 2021)</link> is required, for detecting and auto-ban players using
+    speed hack, code injection, memory injection, and wallhacks.\r\n\r\n<b>ULogin
+    Pro 2.0 version 2.3.5</b> or later is required for the User report system, with
+    this system players can report hackers/cheaters in-game by clicking in the player
+    name in the scoreboard menu > click in the <b>Report</b> option button and filling
+    a report, then you or the game admins/moderators can manually review these reports
+    in the Admin Panel menu and taking the pertinent actions.\r\n\r\n<b>INTEGRATION</b>\n\r\nOpen
+    and follow the integration wizard in the <i>top navigation menu > MFPS > Addons
+    > AntiCheat > <b>Integration</b></i>.\r"
+  TutorialScript: AntiCheatDocumentation

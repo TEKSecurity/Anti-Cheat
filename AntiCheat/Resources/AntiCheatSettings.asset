@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: aa6d17d3e057d38439bb05b49fc4f406, type: 3}
+  m_Name: AntiCheatSettings
+  m_EditorClassIdentifier: 
+  autoBanCheaters: 1
+  detectWallHack: 1
+  detectCodeInjection: 1
+  autoBanAuthorName: Anti Cheat
+  banReasonMessage: You have been banned for using {0}
+  OnBanLoadScene: Login
+  allowUsersReports: 1
+  reportOptions:
+  - OFFENSIVE LANGUAGE
+  - EXPLOITING
+  - CHEATING
+  - BOOSTING
+  - OFFENSIVE CONTENT
+  reportUI: {fileID: 5046755799605042170, guid: 0c03eaa0ed9e47a418dcfb9863ff05d9,
+    type: 3}
